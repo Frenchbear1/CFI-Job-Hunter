@@ -2,13 +2,13 @@
  {
   "name": "Liberty University",
   "place": "Lynchburg, VA",
-  "type": "workday",
+  "type": "browser",
   "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff?q=flight"
  },
  {
   "name": "Embry-Riddle",
   "place": "Daytona Beach and Prescott",
-  "type": "workday",
+  "type": "browser",
   "url": "https://embryriddle.wd1.myworkdayjobs.com/External"
  },
  {
