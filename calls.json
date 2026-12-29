@@ -1,0 +1,307 @@
+{
+ "before": [
+  "Call Tuesday to Thursday, mid-morning or mid-afternoon. Early mornings, late afternoons and good-weather Saturdays are when instructors are flying.",
+  "Ask for the chief instructor by title, or by name if the school’s team page lists one.",
+  "Open the school’s website first. Know their planes, their airport and one specific thing you like.",
+  "Have your logbook totals, calendar and a pen in front of you.",
+  "Stand up, smile and slow down. Use the script to practice, then say it your own way.",
+  "Keep every answer true. Aviation is small, and your logbook and FAA record will be checked."
+ ],
+ "open": [
+  {
+   "t": "When the front desk answers",
+   "say": "Hi, my name is {name}. I’m a flight instructor, and I’m hoping to speak with your chief instructor. Is this a good time to catch them?"
+  },
+  {
+   "t": "When you reach the chief instructor",
+   "say": "Hi, this is {name}. I’m a new CFI with about {hours} hours, and I’ve been flying the {plane}. {hook} Are you looking for any instructors now, or do you expect to be in the next few months?"
+  },
+  {
+   "t": "If they give you 30 more seconds",
+   "say": "I like teaching, and I’d put students first while I build time. I’ve also trained in the {plane2}{degree}. I’d love to come in, meet you and teach you a short lesson. Would one day this week or next work?"
+  },
+  {
+   "t": "Leave this voicemail",
+   "say": "Hi, this is {name}, {phone}. I’m a CFI with about {hours} hours, most recently in the {plane}. I’m calling to ask about instructor openings at {school}, now or in the coming months. I’ll email my resume today and try you again in a few days. Again, {name}, {phone}. Thank you."
+  }
+ ],
+ "groups": [
+  {
+   "t": "At the front desk",
+   "items": [
+    {
+     "they": "“What is this about?”",
+     "say": "I’m a flight instructor, and I’d like to ask about teaching here. Who handles instructor hiring?",
+     "why": "Say it plainly. Being vague gets you treated like a sales call."
+    },
+    {
+     "they": "“They’re flying right now.”",
+     "say": "No problem. When do they usually land or have a gap? And may I have their name, so I ask for the right person?",
+     "why": "A name and a time turn a cold call into an expected one."
+    },
+    {
+     "they": "“Just email your resume.”",
+     "say": "Happy to. What’s the best address, and whose attention should I put it to? I’ll send it today. Would Thursday be a good day to check that they got it?",
+     "why": "Get a person’s name and leave with a follow-up day."
+    },
+    {
+     "they": "“You have to apply online.”",
+     "say": "I’ll do that today. Once it’s in, who should I let know? I’d like to introduce myself and not only be a form.",
+     "why": "Apply first, then call back and say you did."
+    },
+    {
+     "they": "“We’re not hiring.”",
+     "say": "Thanks for telling me. Would the chief instructor mind a two-minute call anyway? I’d like to introduce myself for when that changes.",
+     "why": "The front desk may not know what the chief is planning."
+    }
+   ]
+  },
+  {
+   "t": "They sound interested",
+   "items": [
+    {
+     "they": "“Tell me about yourself.”",
+     "say": "I’m a new CFI with about {hours} hours. Most of my recent time is in the {plane}, and I trained in the {plane2} too{degree}. What I enjoy most is helping something click for a student. I’m looking for a school where I can teach full lessons, learn your standards and stay busy.",
+     "why": "Keep it under 45 seconds. End on teaching, not on building hours."
+    },
+    {
+     "they": "“Do you have your CFII?”",
+     "say": "Not yet. I can teach private students, commercial maneuvers and flight reviews today. I’d like to add the CFII. Would you bring me on with primary students while I work on it?",
+     "why": "Answer first, then turn it into what you can do now. Ask if they help pay for it."
+    },
+    {
+     "they": "“How many hours do you have?”",
+     "say": "About {hours} total, with my recent time in the {plane}. I’m a new instructor, so I’d welcome a standardization flight and some supervision on my first students.",
+     "why": "Say the number without apologizing. Never round up past your logbook."
+    },
+    {
+     "they": "“How much have you taught?”",
+     "say": "I’m new, so my teaching has mostly been in my CFI training. I can show you how I teach. Pick any private pilot topic and I’ll come in and give you a ten-minute lesson.",
+     "why": "Offering the lesson answers the real worry."
+    },
+    {
+     "they": "“Did you fail any checkrides?”",
+     "say": "If yes: Yes, my [checkride]. I missed [item]. I went back, trained it with my instructor and passed, and it changed how I’d teach it. If no: No, I passed them all the first time.",
+     "why": "Always tell the truth. Schools can find out, and a calm answer works in your favor."
+    },
+    {
+     "they": "“Why us?”",
+     "say": "{hook} I’m also looking for a school with steady students and clear standards, and I’d like to learn from experienced instructors. What do your best instructors here do well?",
+     "why": "Add one detail from their website."
+    },
+    {
+     "they": "“How long would you stay?”",
+     "say": "I’d plan on [honest length of time], and I’d finish what I start with my students. If I ever move on, I’d give you proper notice so nobody is left halfway.",
+     "why": "Work out your honest answer before you call. Don’t promise two years if you don’t mean it."
+    },
+    {
+     "they": "“Where do you live? Would you move?”",
+     "say": "I’m in the Nazareth area now. If this is the right fit, I’d move. How soon would you need someone here?",
+     "why": "If you would commute, say how long the drive is and that you have thought about early lessons."
+    },
+    {
+     "they": "“When can you start?”",
+     "say": "I can start [date]. I can come in for an interview and a standardization flight before that.",
+     "why": "Have a real date ready."
+    },
+    {
+     "they": "“Can you work weekends?”",
+     "say": "Yes, I know that’s when many students can fly. Which days are hardest for you to cover right now?",
+     "why": "Only say yes if you can. The days nobody wants are a good way in."
+    },
+    {
+     "they": "“What pay do you want?”",
+     "say": "I’m flexible for the right place. What do you normally pay a new instructor for flight and ground time, and about how many hours do they bill a month?",
+     "why": "Let them name a number first. New CFIs often see about $25 to $40 an hour."
+    },
+    {
+     "they": "“Can you come in?”",
+     "say": "Yes. I can do [day] or [day]. Who will I meet, should I prepare a lesson, and will we fly? I’ll bring my certificates, medical, ID and logbook.",
+     "why": "Repeat the day, time and address before you hang up."
+    },
+    {
+     "they": "A technical question on the spot",
+     "say": "Give the answer and the reason if you know it. If you don’t: I’m not certain, and I’d rather look it up than guess. I’d check [the POH, the ACS or the FAR]. May I email you the answer today?",
+     "why": "Then send it. That is how a good instructor handles a question."
+    }
+   ]
+  },
+  {
+   "t": "They say no, or not yet",
+   "items": [
+    {
+     "they": "“We’re not hiring right now.”",
+     "say": "Thank you, I appreciate the straight answer. Do you keep a list of instructors for when something opens? I’d like to be on it. When do you usually add people, and would it be okay if I checked in next month?",
+     "why": "Ask for all three: the list, the timing, and permission to call back."
+    },
+    {
+     "they": "“We’ll keep you on file.”",
+     "say": "Thank you. What would make me one of the first people you’d call? And who should I check in with, and when?",
+     "why": "A file is easy to forget. A name and a date are not."
+    },
+    {
+     "they": "“We only hire our own graduates.”",
+     "say": "That makes sense. Has that ever changed when you were short? If I did my CFII or a checkout with you, would that count?",
+     "why": "Don’t pay for training just to be considered. Ask for a clear answer in writing first."
+    },
+    {
+     "they": "“You need your CFII.”",
+     "say": "Understood. If I finished it, would you interview me? What else would you want to see? I’ll call you the week I pass.",
+     "why": "Write the date down. Calling back with the rating done shows you follow through."
+    },
+    {
+     "they": "“You need more hours or more teaching time.”",
+     "say": "What number do you look for? Is that your rule or your insurance company’s? If it’s insurance, is there a plane I could start in, or ground school and simulator work I could do first?",
+     "why": "An insurance rule may cover only some of the planes."
+    },
+    {
+     "they": "“We have a stack of resumes.”",
+     "say": "I believe it. What are most of them missing? I’d be glad to come in for ten minutes and teach you something, so you have a face with the name.",
+     "why": "Meeting you is what moves you out of the pile."
+    },
+    {
+     "they": "“It’s slow in the winter.”",
+     "say": "That makes sense. When does it pick up, and when do you start choosing people for spring? I’d like to be trained on your standards before you get busy.",
+     "why": "Set your follow-up a month before the busy date they give."
+    },
+    {
+     "they": "“Call back in the spring.”",
+     "say": "I will. Is early March good, and should I ask for you? In the meantime, may I send my resume so you have it?",
+     "why": "Turn the season into a week."
+    },
+    {
+     "they": "“We only need someone part-time.”",
+     "say": "I’m open to that. Which days, and about how many students? If it goes well, is there room to grow?",
+     "why": "Part-time teaching gives you real students to talk about at the next interview."
+    },
+    {
+     "they": "They want to hang up",
+     "say": "I’ll let you go. Thanks for your time. If you hear of a school nearby that needs an instructor, I’d be grateful for the name.",
+     "why": "Stay polite. The same person may answer next time."
+    },
+    {
+     "they": "A flat no",
+     "say": "Thank you for being direct. Is there anyone else in the area you’d call if you were me?",
+     "why": "Chiefs know each other, so one no can still give you a lead."
+    }
+   ]
+  },
+  {
+   "t": "They offer something to be careful with",
+   "items": [
+    {
+     "they": "“You’d be a 1099 contractor.”",
+     "say": "Okay. Who sets the schedule, and could I teach elsewhere? Does your insurance cover me while I’m teaching, and may I see that in writing?",
+     "why": "As a contractor you pay both halves of payroll tax. If they control your hours and methods, it may really be a job."
+    },
+    {
+     "they": "“You’d sign a training contract.”",
+     "say": "I’m open to reading it. How much is it, how long does it last, and does it shrink each month? What happens if you let me go?",
+     "why": "Never sign on the spot. Take it home, and consider having a lawyer read it."
+    },
+    {
+     "they": "“Do your CFII with us first, then we’ll hire you.”",
+     "say": "Would you put the job offer in writing, with the start date and pay, before I pay for training?",
+     "why": "Without that, you are a customer and not a new hire."
+    },
+    {
+     "they": "“We only pay for flight time.”",
+     "say": "About how much ground, briefing and no-show time does an instructor have in a normal week? What did your newest instructor bill last month?",
+     "why": "Work out the pay for all the hours you are there."
+    },
+    {
+     "they": "“You’ll get plenty of hours.”",
+     "say": "That’s great to hear. How many did your newest instructor fly last month, and how many students would I start with?",
+     "why": "A number means more than a promise."
+    },
+    {
+     "they": "“Can you decide today?”",
+     "say": "I’m very interested. Could you email me the pay, schedule and any contract? I’ll give you an answer by [day].",
+     "why": "A good school will give you a day or two."
+    }
+   ]
+  }
+ ],
+ "list": [
+  "“Do you keep a list for future openings? I’d like to be on it.”",
+  "“When do you expect to add someone?”",
+  "“Who should I check in with, and is once a month okay?”",
+  "“What would make me an easy yes when that time comes?”",
+  "“Could I stop by, see the school and shake your hand?”",
+  "“Do you ever need help with ground school, discovery flights, the simulator or weekend cover?”",
+  "“Do you know another school that’s short on instructors?”"
+ ],
+ "end": [
+  "Repeat what happens next, with a day: “I’ll send my resume today and call you on the 15th.”",
+  "Get the person’s name, title and direct email.",
+  "Thank them by name.",
+  "Log the call here before you make the next one."
+ ],
+ "walk": [
+  "Walking in works well at small schools. Go on a weekday when the weather is too poor to fly, because the staff are inside.",
+  "Dress one step above their instructors. Bring two printed resumes and one lesson plan.",
+  "Say: “Hi, I’m {name}, a CFI. I wanted to introduce myself in person. Is the chief instructor free for two minutes?”",
+  "If they’re busy, leave the resume, get a name and call the next day.",
+  "Ask the examiner from your CFI checkride and your own instructors which schools need help. A name they give you is the best opening line you can have."
+ ],
+ "msgs": [
+  {
+   "t": "Email after they ask for your resume",
+   "sub": "CFI resume: {name}",
+   "say": "Hi [first name],\n\nThanks for speaking with me today about teaching at {school}. My resume is attached.\n\nI’m a CFI with about {hours} hours, most recently in the {plane}, and I’ve also trained in the {plane2}. I’d be glad to come in, meet you and teach a short lesson on any topic you choose.\n\nI’ll check in next week. My number is {phone}.\n\n{name}"
+  },
+  {
+   "t": "Email when they aren’t hiring",
+   "sub": "CFI for future openings: {name}",
+   "say": "Hi [first name],\n\nThank you for being straight with me today. I’d still like to teach at {school}, so please add me to your list for future openings. My resume is attached.\n\nYou mentioned things may change around [month]. I’ll check in then, and I’ll let you know if I add my CFII before that. If you need weekend cover, ground school or discovery flights sooner, I’d be happy to help.\n\n{name}\n{phone}"
+  },
+  {
+   "t": "Monthly check-in",
+   "sub": "Checking in: {name}, CFI",
+   "say": "Hi [first name],\n\nWe spoke in [month] about teaching at {school}. I’m still interested. Since then I’ve [one true update: hours, a rating, students, currency].\n\nHas anything changed with your instructor needs? I can come in any day this week.\n\n{name}\n{phone}"
+  },
+  {
+   "t": "First email when nobody answers the phone",
+   "sub": "CFI interested in {school}",
+   "say": "Hi,\n\nI’m a CFI with about {hours} hours, most recently in the {plane}. {hook}\n\nDo you need an instructor now, or do you expect to in the next few months? I’d like to stop by, introduce myself and teach a ten-minute lesson so you can see how I work.\n\nMy resume and a sample lesson plan are attached.\n\n{name}\n{phone}"
+  },
+  {
+   "t": "Thank-you after an interview",
+   "sub": "Thank you: {name}",
+   "say": "Hi [first name],\n\nThank you for your time today. I enjoyed [one specific thing], and it made me want to teach at {school} even more.\n\nYou asked about [question]. [Your answer, with the reference.]\n\nIs there anything else you need from me? I can start [date].\n\n{name}\n{phone}"
+  }
+ ],
+ "after": [
+  "Send the thank-you or resume the same day.",
+  "No answer to a voicemail: call again in three days, at a different time.",
+  "Resume sent: call after a week.",
+  "On their list: check in once a month, or on the date they gave.",
+  "Tried three times with no reply: stop calling and try walking in, or move on."
+ ],
+ "src": [
+  [
+   "Angle of Attack: first CFI job",
+   "https://www.angleofattack.com/first-cfi-job/"
+  ],
+  [
+   "AOPA: interview red flags",
+   "https://www.aopa.org/training-and-safety/flight-schools/flight-school-business/newsletter/2019/july/19/red-flags-at-job-interviews"
+  ],
+  [
+   "Pilots of America: what to ask a school",
+   "https://pilotsofamerica.com/community/threads/what-should-i-ask-this-flight-school.115631/unread?new=1"
+  ],
+  [
+   "Drexel: contacting employers",
+   "https://drexel.edu/scdc/professional-pointers/job-search/contact-employers"
+  ],
+  [
+   "McMaster: cold calling",
+   "https://www.eng.mcmaster.ca//app/uploads/2025/02/Cold-Calling.pdf"
+  ],
+  [
+   "AOPA: hiring checklist for schools",
+   "https://www.aopa.org/training-and-safety/flight-schools/flight-school-business/newsletter/2011/june/17/checklist-for-hiring-flight-instructors"
+  ]
+ ]
+}
