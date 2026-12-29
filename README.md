@@ -10,3 +10,5 @@ There is no build step. To ship a change, edit the files, then raise the number 
 `worker/boards.json` is the starting list of job boards. The live list is in the Worker's D1 database, `cfi-job-watch`.
 
 Board types: `page` is read by the Worker. `browser` is a board that refuses the Worker (Workday does), so the scheduled Claude search opens it instead and records the result.
+
+The app is read only for everyone else. Alerts, syncing and every setting need the owner's password, which is checked by the Worker. `worker/schema.sql` has the database tables.
