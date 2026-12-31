@@ -1,4 +1,4 @@
-const C='cfi-7',API='https://cfi-job-hunter.frenchbear1.workers.dev/api/';
+const C='cfi-8',API='https://cfi-job-hunter.frenchbear1.workers.dev/api/';
 const FILES=['./','manifest.webmanifest','icon-180.png','icon-192.png','schools.json','housing.json','extras.json','calls.json','geo.json','zips.csv'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).catch(()=>{}))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!=C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
