@@ -93,7 +93,7 @@ dialog{width:min(620px,92vw);margin:auto;max-height:88vh;border-radius:28px}@key
 <section data-v="career"><div class="top"><h1>Advice</h1><button class="rb mo" data-sheet="shM" aria-label="More"><svg class="i"><use href="#i-more"/></svg></button></div><div id="car"></div>
 <h2>About this app</h2><div class="list"><details class="they"><summary>Drive times</summary><div class="bd"><p id="dm"></p></div></details>
 <details class="they"><summary>How schools are ranked</summary><div class="bd"><p>Out of 100: hiring evidence up to 40, CFII rule up to 25, planes you know up to 15, and school size up to 20. Longer drives lower a school’s place, and so does asking for more teaching experience than you have. It is a judgment from public pages, not a promise.</p></div></details>
-<details class="they"><summary>Where the facts come from</summary><div class="bd"><p>The first research was done on December 29, 2026, from the websites of about 270 schools, mostly the nearest and largest. “Not checked” means I only saw the school in a directory. Many job ads have no date, so confirm by phone.</p><p>Photos and staff belong to the schools, so the links open their own pages.</p><p class="soft">Map outlines: US Census. Road times: OpenStreetMap contributors.</p></div></details></div></section>
+<details class="they"><summary>Where the facts come from</summary><div class="bd"><p><span id="vn">Research started on December 29, 2026.</span> “Not checked” means I only saw the school in a directory. Many job ads have no date, so confirm by phone.</p><p>Photos and staff belong to the schools, so the links open their own pages.</p><p class="soft">Map outlines: US Census. Road times: OpenStreetMap contributors.</p></div></details></div></section>
 
 <section data-v="settings"><div class="top"><h1>Settings</h1><button class="rb mo" data-sheet="shM" aria-label="More"><svg class="i"><use href="#i-more"/></svg></button></div><div class="card" id="acc"></div><div id="ctl" hidden>
 <h2>Website checks</h2><div class="card"><label for="dv">How often<select id="dv"></select></label><p class="soft" id="cap" style="margin-top:10px"></p><div class="acts"><button class="p" id="all">Check all now</button></div><p class="soft" id="als" role="status" style="margin-top:8px"></p></div>
@@ -241,7 +241,7 @@ a.push('When you finish, tell me in a few short sentences what is new and who I 
 const kr=()=>{$('kp').textContent=ask()};for(const i of['kw','kd','ks'])$(i).addEventListener('input',()=>{kr();$('km').textContent='Paste it into a new Claude chat with your Cloudflare and GitHub connected.'});
 $('kc').onclick=async()=>{kr();try{await navigator.clipboard.writeText($('kp').textContent);$('km').textContent='Copied. Open Claude and paste it into a new chat.'}catch{$('km').textContent='Could not copy. Open “See the prompt” below and copy it from there.'}};
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()});
-const V='5',views=['jobs','schools','calls','mine','housing','career','settings'];
+const V='6',views=['jobs','schools','calls','mine','housing','career','settings'];
 function view(v){if(!views.includes(v))v='jobs';document.body.dataset.view=v;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(location.hash!='#'+v)history.replaceState(null,'','#'+v)}
 const route=()=>{const m=location.hash.match(/^#setup=([\w-]{20,64})$/);if(m){code=m[1];history.replaceState(null,'','#settings');view('settings');acc();return}for(const d of document.querySelectorAll('dialog[open]'))shut(d);view(location.hash.slice(1));scrollTo(0,0)};
 let code='',CF=null,BD=[];const tok=()=>ls('tok');
@@ -286,7 +286,7 @@ addEventListener('hashchange',route);acc();route();if('serviceWorker'in navigato
 try{T=JSON.parse(ls('track')||'{}')}catch{}
 $('st').innerHTML='<option value="">Every state</option>'+[...new Set(S.map(s=>s.state))].sort().map(s=>`<option>${s}</option>`).join('');
 H.sort((a,b)=>hav(...HOME,a.lat,a.lon)-hav(...HOME,b.lat,b.lon));$('ar').innerHTML=H.map((h,i)=>`<option value="${i}">${E(h.area)}, ${E(h.state)}</option>`).join('');
-$('dm').textContent='From Nazareth, schools within about 300 miles use real road routes without traffic. For farther schools and other addresses, the page finds your ZIP code or town and estimates the drive from how the real routes behaved, so short trips can be off by 10 minutes or more. “Directions” opens Google Maps with the address you typed.';
+$('vn').textContent=`Research started on December 29, 2026. So far ${S.filter(s=>s.verified=='school_site').length} of ${S.length.toLocaleString()} schools have been read on their own websites, the East Coast and the largest first.`;$('dm').textContent='From Nazareth, schools within about 300 miles use real road routes without traffic. For farther schools and other addresses, the page finds your ZIP code or town and estimates the drive from how the real routes behaved, so short trips can be off by 10 minutes or more. “Directions” opens Google Maps with the address you typed.';
 $('origin').value=O.text;calc();filt();house();career();tk();old();meForm();calls();kr();const o=ls('origin');if(o){await setO(o);cur=null;calls();old()}await pull();jobs();
 })();
 }</script></body></html>
