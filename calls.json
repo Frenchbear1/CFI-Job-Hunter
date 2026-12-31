@@ -96,7 +96,7 @@
     },
     {
      "they": "“Where do you live? Would you move?”",
-     "say": "I’m in the Nazareth area now. If this is the right fit, I’d move. How soon would you need someone here?",
+     "say": "I’m in the {town} area now. If this is the right fit, I’d move. How soon would you need someone here?",
      "why": "If you would commute, say how long the drive is and that you have thought about early lessons."
     },
     {
