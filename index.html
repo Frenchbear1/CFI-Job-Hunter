@@ -295,7 +295,7 @@ a.push('When you finish, tell me in a few short sentences what is new and who I 
 const kr=()=>{$('kp').textContent=ask()};for(const i of['kw','kd','ks'])$(i).addEventListener('input',()=>{kr();$('km').textContent='Paste it into a new Claude chat with your Cloudflare and GitHub connected.'});
 $('kc').onclick=async()=>{kr();try{await navigator.clipboard.writeText($('kp').textContent);$('km').textContent='Copied. Open Claude and paste it into a new chat.'}catch{$('km').textContent='Could not copy. Open “See the prompt” below and copy it from there.'}};
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()});
-const V='10',views=['jobs','schools','calls','mine','housing','career','settings'];
+const V='11',views=['jobs','schools','calls','mine','housing','career','settings'];
 function view(v){if(!views.includes(v))v='jobs';document.body.dataset.view=v;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(location.hash!='#'+v)history.replaceState(null,'','#'+v)}
 const route=()=>{const m=location.hash.match(/^#setup=([\w-]{20,64})$/);if(m){code=m[1];history.replaceState(null,'','#settings');view('settings');acc();return}for(const d of document.querySelectorAll('dialog[open]'))shut(d);view(location.hash.slice(1));scrollTo(0,0)};
 let code='',CF=null,BD=[];const tok=()=>ls('tok');
